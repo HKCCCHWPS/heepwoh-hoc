@@ -73,9 +73,16 @@
 /* 班別順序：每級 I → G → W → T → S → L（校內班別序） */
 var LEVELS = ["1","2","3","4","5","6"];
 var SUFFIX = ["I","G","W","T","S","L"];
-/* 每班連結：未設定時留空字串（現為示範連結，收到真連結後逐班換上） */
-var DEMO = "https://hourofcode.com/";
-var LINKS = {};
+/* 每班連結：未設定時顯示「連結待設定」（收到真連結後逐班換上） */
+var DEMO = "";
+var LINKS = {
+  "1I": "https://studio.code.org/tw/sections/WVCKHG",
+  "1G": "https://studio.code.org/tw/sections/RVFJDC",
+  "1W": "https://studio.code.org/tw/sections/BHRGHJ",
+  "1T": "https://studio.code.org/tw/sections/SZCRBP",
+  "1S": "https://studio.code.org/tw/sections/DCTNGW",
+  "1L": "https://studio.code.org/tw/sections/ZRMWBR"
+};
 /* 建立 36 班清單 */
 var classes = [];
 LEVELS.forEach(function(l){ SUFFIX.forEach(function(s){ classes.push(l + s); }); });
